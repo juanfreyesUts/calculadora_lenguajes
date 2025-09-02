@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Operaciones con Alfabetos</h2>
+<form method="post">
+    <label>Lista A:</label>
+    <input type="text" name="lista_a" required placeholder="a,b,c">
+    <label>Lista B:</label>
+    <input type="text" name="lista_b" required placeholder="b,c,d">
+    <label>Operación:</label>
+    <select name="operacion">
+        <option value="pertenencia">Pertenencia</option>
+        <option value="union">Unión</option>
+        <option value="interseccion">Intersección</option>
+        <option value="complemento">Complemento</option>
+        <option value="diferencia_absoluta">Diferencia absoluta</option>
+        <option value="diferencia_simetrica">Diferencia simétrica</option>
+    </select>
+    <button type="submit">Calcular</button>
+</form>
+{% if resultado %}
+<p><b>Resultado:</b> {{ resultado }}</p>
+{% endif %}
+{% endblock %}

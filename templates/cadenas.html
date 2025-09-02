@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Operaciones con Cadenas</h2>
+<form method="post">
+    <label>Cadena A:</label>
+    <input type="text" name="cadena_a">
+    <label>Cadena B (si aplica):</label>
+    <input type="text" name="cadena_b">
+    <label>Operación:</label>
+    <select name="operacion">
+        <option value="longitud">Longitud</option>
+        <option value="concatenacion">Concatenación</option>
+        <option value="potenciacion">Potenciación</option>
+        <option value="reflexion">Reflexión</option>
+    </select>
+    <label>Potencia (si aplica):</label>
+    <input type="number" name="n" value="2">
+    <button type="submit">Calcular</button>
+</form>
+{% if resultado %}
+<p><b>Resultado:</b> {{ resultado }}</p>
+{% endif %}
+{% endblock %}

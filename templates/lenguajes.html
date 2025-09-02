@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Operaciones con Lenguajes</h2>
+<form method="post">
+    <label>Lenguaje A (separar con comas):</label>
+    <input type="text" name="lista_a">
+    <label>Lenguaje B (separar con comas):</label>
+    <input type="text" name="lista_b">
+    <label>Operación:</label>
+    <select name="operacion">
+        <option value="concatenacion">Concatenación</option>
+        <option value="potencia">Potencia</option>
+        <option value="reflexion">Reflexión</option>
+        <option value="union">Unión</option>
+        <option value="resta">Resta</option>
+        <option value="kleene">Cláusula Kleene</option>
+        <option value="positiva">Cláusula Positiva</option>
+    </select>
+    <label>Potencia (n):</label>
+    <input type="number" name="n" value="2">
+    <label>Hasta potencia (m):</label>
+    <input type="number" name="m" value="3">
+    <button type="submit">Calcular</button>
+</form>
+{% if resultado %}
+<p><b>Resultado:</b> {{ resultado }}</p>
+{% endif %}
+{% endblock %}
